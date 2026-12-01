@@ -302,6 +302,105 @@
         30
       ],
       "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.jouer.f.140x35",
+      "path": "assets/boutons/jouer_f_140x35_RGBA.png",
+      "sha256": "bb8c788b29481c80b8ec09552410e539ba5a5d0a642f514f5cdf6e32d285fbea",
+      "source_ref": "draft/etudes/boutons_format_uniforme/exports/jouer_f_140x35_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        140,
+        35
+      ],
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.palmares.f.140x35",
+      "path": "assets/boutons/palmares_f_140x35_RGBA.png",
+      "sha256": "b2684eb5cb9527371656f9cb0c68cd995b1a55deac0378f533deb0cbb89a1c1a",
+      "source_ref": "draft/etudes/boutons_format_uniforme/exports/palmares_f_140x35_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        140,
+        35
+      ],
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.attaquer.on.f.140x35",
+      "path": "assets/boutons/attaquer_on_f_140x35_RGBA.png",
+      "sha256": "99d494ceb508f75b8da755fc6ff4016039417b74aba284f56520a09decd73152",
+      "source_ref": "draft/etudes/boutons_format_uniforme/exports/attaquer_on_f_140x35_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        140,
+        35
+      ],
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.attaquer.off.f.140x35",
+      "path": "assets/boutons/attaquer_off_f_140x35_RGBA.png",
+      "sha256": "5e501830edfe8fcaa0e10d5191ca1a69d0b4dbb71f890dd8d84454f31000413e",
+      "source_ref": "draft/etudes/boutons_format_uniforme/exports/attaquer_off_f_140x35_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        140,
+        35
+      ],
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.abandon.f.140x35",
+      "path": "assets/boutons/abandon_f_140x35_RGBA.png",
+      "sha256": "0dce9cd693069cf5902902e116ad8bf6cdfb4d3a3a707c112190df8e760b46c8",
+      "source_ref": "draft/etudes/boutons_format_uniforme/exports/abandon_f_140x35_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        140,
+        35
+      ],
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.jouer.f.master",
+      "path": "assets/boutons/jouer_f_recompose_HD_1108x277_RGBA.png",
+      "sha256": "cdb0754e83c9f8b253f9e0ee4ca82bd8e9174fdfe424ddb0afec397f0326ed0c",
+      "source_ref": "draft/etudes/boutons_format_uniforme/maitres/jouer_f_recompose_HD_1108x277_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        1108,
+        277
+      ],
+      "usage": "HD_MASTER_NOT_RUNTIME",
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.palmares.f.master",
+      "path": "assets/boutons/palmares_f_recompose_HD_1164x291_RGBA.png",
+      "sha256": "853e38bea5c50dcff423b46482b553f065788572ace2c36c4edf4b908eaf2c87",
+      "source_ref": "draft/etudes/boutons_format_uniforme/maitres/palmares_f_recompose_HD_1164x291_RGBA.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        1164,
+        291
+      ],
+      "usage": "HD_MASTER_NOT_RUNTIME",
+      "device_status": "ON_DEVICE_UNVERIFIED"
+    },
+    {
+      "id": "boutons.abandon.f.master",
+      "path": "assets/boutons/abandon_f_master_2124x531_RGBA.png",
+      "sha256": "cc09fc6f605236657aae5b282bdea1f4c8b6bd2b8617b52f7545b77b50239bc7",
+      "source_ref": "draft/Bouton_Abandon.png",
+      "po_validation_ref": "https://github.com/Kharn27/ESP32-OTA-Battleship/pull/165#issuecomment-7010605602",
+      "dimensions": [
+        2124,
+        531
+      ],
+      "usage": "HD_MASTER_NOT_RUNTIME",
+      "device_status": "ON_DEVICE_UNVERIFIED"
     }
   ]
 }
